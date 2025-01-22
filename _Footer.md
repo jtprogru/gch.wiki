@@ -1,1 +1,1 @@
-Mikhail Savin aka jtprogru -> [Bear Chat](https://t.me/jtprogru_chat)
+Mikhail Savin aka [@jtprogru](https://github.com/jtprogru) -> [Bear Chat](https://t.me/jtprogru_chat)
